@@ -1,0 +1,64 @@
+body{
+    text-align: center;
+    background-image: url(drumbg.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+h1{
+    font-size: 5rem;
+    color:#dbedf3;
+    font-family: "Arvo",cursive;
+    text-shadow:3px 0 #da0463;
+}
+footer{
+    color: #dbedf3;
+    font-family: sans-serif;
+}
+.w{
+    background-image: url("w.jpg");
+}
+.a{
+    background-image: url("w.jpg");
+}
+
+.s{
+    background-image: url("w.jpg");
+}
+
+.d{
+    background-image: url("w.jpg");
+}
+.j{
+    background-image: url("w.jpg");
+}
+.k{
+    background-image: url("w.jpg");
+}
+.l{
+    background-image: url("w.jpg");
+}
+.set{
+    margin:10% auto;
+}
+.pressed{
+    box-shadow:0 3px 4px 0 #dedede;
+    opacity:0.5;
+}
+.red{
+    color: red;
+}
+.drum{
+    outline:none;
+    border:10px solid #404b69;
+    font-size: 5rem;
+    font-family: "Arvo",cursive;
+    line-height:2;
+    font-weight: 900;
+    color:#da0463;
+    text-shadow: 3px 0 #dbedf3;
+    border-radius: 15px;
+    display: inline-block;
+    width:150px;
+    height: 150px;
+}
+
